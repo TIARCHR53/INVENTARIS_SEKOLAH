@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Barang extends Model
+{
+    protected $table = 'barangs';
+    protected $fillable = ['kode', 'nama', 'stok'];
+
+    public function peminjamann()
+    {
+    return $this->hasMany(Peminjaman::class);
+    }
+}
+
